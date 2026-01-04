@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="All Test Suite">
+    <listeners>
+        <listener class-name="utility.AnnotationTransformer"></listener>
+    </listeners>
+
+    <test verbose="2" preserve-order="true" name="/Users/vivekdhole27/Desktop/IntelliJ_API_RestAssured/API_RestAssured_Automation/src/test/java/restFullTestScript/AssertionsFrameworkTest.java">
+        <classes><class name="restFullTestScript.AssertionsFrameworkTest">
+            <methods><include name="getAllBookings"/>
+                <include name="createNewBooking"/>
+                <include name="updateABooking"/>
+                <include name="partialUpdateBooking"/>
+                <include name="deleteBookingTest"/>
+            </methods>
+        </class>
+        </classes>
+    </test>
+</suite>
